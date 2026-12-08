@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "cs4",
+  "version": "0.1.0",
+  "name": "Itens Lendarios",
+  "environment": "*",
+  "entrypoints": { "main": ["cs4.ItensLendarios"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
